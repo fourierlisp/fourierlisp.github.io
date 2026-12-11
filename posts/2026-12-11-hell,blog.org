@@ -1,10 +1,11 @@
 #+title: hell,blog
 #+date: <2026-12-11 06:54>
 #+description:
-#+filetags:
+#+filetags: .emacs.d配置讲解
 
-* first
-讲解purcell的blog
+* 前言
+
+以purcell的eamca.d的配置代码为蓝本,用现代风格重写.
 
 * early-init.el
-要点: ...
+首先,要弄懂该文件的用途

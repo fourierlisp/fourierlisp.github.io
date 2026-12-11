@@ -5,7 +5,7 @@
 <description><![CDATA[FourierLisp 的博客]]></description>
 <link>https://fourierlisp.github.io/</link>
 <atom:link href="https://fourierlisp.github.io/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 11 Dec 2026 06:55:15 -0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:10:00 -0800</lastBuildDate>
 <item>
   <title><![CDATA[hell,blog]]></title>
   <description><![CDATA[
@@ -13,28 +13,29 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org111ae64">1. first</a></li>
-<li><a href="#orgeeb2a73">2. early-init.el</a></li>
+<li><a href="#orge083f36">1. 前言</a></li>
+<li><a href="#org1640e0f">2. early-init.el</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-org111ae64" class="outline-2">
-<h2 id="org111ae64"><span class="section-number-2">1.</span> first</h2>
+<div id="outline-container-orge083f36" class="outline-2">
+<h2 id="orge083f36"><span class="section-number-2">1.</span> 前言</h2>
 <div class="outline-text-2" id="text-1">
 <p>
-讲解purcell的blog
+以purcell的eamca.d的配置代码为蓝本,用现代风格重写.
 </p>
 </div>
 </div>
-<div id="outline-container-orgeeb2a73" class="outline-2">
-<h2 id="orgeeb2a73"><span class="section-number-2">2.</span> early-init.el</h2>
+<div id="outline-container-org1640e0f" class="outline-2">
+<h2 id="org1640e0f"><span class="section-number-2">2.</span> early-init.el</h2>
 <div class="outline-text-2" id="text-2">
 <p>
-要点: &#x2026;
+首先,要弄懂该文件的用途
 </p>
 </div>
 </div>
-<div class="taglist"></div>]]></description>
+<div class="taglist"><a href="https://fourierlisp.github.io/tags.html"><span class="tag-label">标签</span></a><span class="tag-separator">: </span><span class="taglist__tags"><a href="https://fourierlisp.github.io/tag-.emacs.d配置讲解.html" class="tag" data-tag=".emacs.d配置讲解" data-index="0">.emacs.d配置讲解</a> </span></div>]]></description>
+  <category><![CDATA[.emacs.d配置讲解]]></category>
   <link>https://fourierlisp.github.io/2026-12-11-hell,blog.html</link>
   <guid>https://fourierlisp.github.io/2026-12-11-hell,blog.html</guid>
   <pubDate>Fri, 11 Dec 2026 06:54:00 -0800</pubDate>
