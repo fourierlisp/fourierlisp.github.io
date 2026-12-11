@@ -1,0 +1,10 @@
+#+title: hell,blog
+#+date: <2026-12-11 06:54>
+#+description:
+#+filetags:
+
+* first
+讲解purcell的blog
+
+* early-init.el
+要点: ...
