@@ -4,8 +4,9 @@
 #+filetags: .emacs.d配置讲解
 
 * 前言
-
 以purcell的eamca.d的配置代码为蓝本,用现代风格重写.
+
+purcell的代码很值得研究.
 
 * early-init.el
 首先,要弄懂该文件的用途
