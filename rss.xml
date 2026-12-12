@@ -5,22 +5,13 @@
 <description><![CDATA[FourierLisp 的博客]]></description>
 <link>https://fourierlisp.github.io/</link>
 <atom:link href="https://fourierlisp.github.io/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 11 Dec 2026 16:22:37 -0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 16:36:06 -0800</lastBuildDate>
 <item>
   <title><![CDATA[hell-blog]]></title>
   <description><![CDATA[
-<nav id="table-of-contents" role="doc-toc">
-<h2>&#30446;&#24405;</h2>
-<div id="text-table-of-contents" role="doc-toc">
-<ul>
-<li><a href="#orgf89f590">1. 前言</a></li>
-<li><a href="#org5e5b59f">2. early-init.el</a></li>
-</ul>
-</div>
-</nav>
-<div id="outline-container-orgf89f590" class="outline-2">
-<h2 id="orgf89f590"><span class="section-number-2">1.</span> 前言</h2>
-<div class="outline-text-2" id="text-1">
+<div id="outline-container-orgec96df2" class="outline-2">
+<h2 id="orgec96df2">前言</h2>
+<div class="outline-text-2" id="text-orgec96df2">
 <p>
 以purcell的eamca.d的配置代码为蓝本,用现代风格重写.
 </p>
@@ -30,9 +21,9 @@ purcell的代码很值得研究.
 </p>
 </div>
 </div>
-<div id="outline-container-org5e5b59f" class="outline-2">
-<h2 id="org5e5b59f"><span class="section-number-2">2.</span> early-init.el</h2>
-<div class="outline-text-2" id="text-2">
+<div id="outline-container-org3b62467" class="outline-2">
+<h2 id="org3b62467">early-init.el</h2>
+<div class="outline-text-2" id="text-org3b62467">
 <p>
 首先,要弄懂该文件的用途
 </p>
