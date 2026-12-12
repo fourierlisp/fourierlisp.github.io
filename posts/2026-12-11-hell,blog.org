@@ -1,4 +1,4 @@
-#+title: hell,blog
+#+title: hell-blog
 #+date: <2026-12-11 06:54>
 #+description:
 #+filetags: .emacs.d配置讲解
