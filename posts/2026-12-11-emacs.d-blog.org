@@ -1,7 +1,7 @@
-#+title: hell-blog
+#+title: emacs.d配置讲解
 #+date: <2026-12-11 06:54>
 #+description:
-#+filetags: .emacs.d配置讲解
+#+filetags: emacs.d
 
 * 前言
 以purcell的eamca.d的配置代码为蓝本,用现代风格重写.
