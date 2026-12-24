@@ -21,24 +21,76 @@
                     </header></div>
 <div id="content">
 <div class="post-date">2026-12-11</div><h1 class="post-title"><a href="https://fourierlisp.github.io/2026-12-11-emacs.d-blog.html">emacs.d配置讲解</a></h1>
-<div id="outline-container-org86a8a32" class="outline-2">
-<h2 id="org86a8a32"><a href="#org86a8a32">前言</a></h2>
-<div class="outline-text-2" id="text-org86a8a32">
+<div id="outline-container-orgddae36b" class="outline-2">
+<h2 id="orgddae36b"><a href="#orgddae36b">前言</a></h2>
+<div class="outline-text-2" id="text-orgddae36b">
 <p>
-以purcell的eamca.d的配置代码为蓝本,用现代风格重写.
+purcell的代码以模块化的方式组织,很值得研究:<a href="https://github.com/purcell/emacs.d/tree/main">https://github.com/purcell/emacs.d/tree/main</a>
 </p>
 
 <p>
-purcell的代码很值得研究.
+但随着emacs的发展及升级,其中有些代码可以根据自身的需求精简.
 </p>
-</div>
-</div>
-<div id="outline-container-org0ab1567" class="outline-2">
-<h2 id="org0ab1567"><a href="#org0ab1567">early-init.el</a></h2>
-<div class="outline-text-2" id="text-org0ab1567">
+
 <p>
-首先,要弄懂该文件的用途
+本文以purcell的emacs.d的配置代码为蓝本,深度分析,保留其精华,并用现代use-package风格重写.
 </p>
+
+<p>
+下面,以文件加载顺序,对每个模块文件进行要点提示,由于AI已达实用阶段,具体讲解工作直接交给AI.
+</p>
+</div>
+</div>
+<div id="outline-container-org5acf272" class="outline-2">
+<h2 id="org5acf272"><a href="#org5acf272">early-init.el</a></h2>
+<div class="outline-text-2" id="text-org5acf272">
+<ul class="org-ul">
+<li>首先,要明白为什么该文件要放在首位加载?</li>
+
+<li><p>
+然后,搞明白其中代码的功能,及代码为什么放在这个文件中.
+</p>
+<div class="org-src-container">
+<pre class="src src-elisp"><span class="org-comment-delimiter">;; </span><span class="org-comment">Adjust garbage collection threshold for early startup
+</span><span class="org-rainbow-delimiters-depth-1">(</span><span class="org-keyword">setq</span> gc-cons-threshold <span class="org-rainbow-delimiters-depth-2">(</span>* 128 1024 1024<span class="org-rainbow-delimiters-depth-2">)</span><span class="org-rainbow-delimiters-depth-1">)</span>
+</pre>
+</div></li>
+</ul>
+<p>
+这行代码原本在purcell的init.el中靠前的位置,我将其移到early-init.el中.
+</p>
+
+<ul class="org-ul">
+<li>搞明白文件的模板:开头及结尾的注释.为什么有的注释是;;;开头,有些是;;开头?</li>
+
+<li><p>
+最后,要注意文件末尾注释部分的内容:
+</p>
+<div class="org-src-container">
+<pre class="src src-elisp"><span class="org-comment-delimiter">;; </span><span class="org-comment">Local Variables&#58;
+</span><span class="org-comment-delimiter">;; </span><span class="org-comment">coding: utf-8
+</span><span class="org-comment-delimiter">;; </span><span class="org-comment">no-byte-compile: t
+</span><span class="org-comment-delimiter">;; </span><span class="org-comment">End:</span>
+</pre>
+</div></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org7790582" class="outline-2">
+<h2 id="org7790582"><a href="#org7790582">init.el</a></h2>
+<div class="outline-text-2" id="text-org7790582">
+<ul class="org-ul">
+<li>要弄明白init.el在.emacs.d目录中的核心地位</li>
+
+<li>该文件的内容,基本照搬purcell.但精简了部分内容,有需要的,可自行增加.</li>
+
+<li>需要弄懂其核心框架
+<ul class="org-ul">
+<li>将需要加载的模块文件放在/lisp目录下.</li>
+<li>通过('requrie &#x2026;)的方式加载相关模块文件.</li>
+<li>custom.el文件的加载时机.</li>
+</ul></li>
+</ul>
 </div>
 </div>
 <div class="taglist"><a href="https://fourierlisp.github.io/tags.html"><span class="tag-label">标签</span></a><span class="tag-separator">: </span><span class="taglist__tags"><a href="https://fourierlisp.github.io/tag-emacs.d.html" class="tag" data-tag="emacs.d" data-index="0">emacs.d</a> </span></div></div>
